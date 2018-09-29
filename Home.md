@@ -1,4 +1,4 @@
 To Do List wiki!
 
-[[AI | AI]]
-[[UI | UI]]
+[AI][AI]
+[UI][UI]
