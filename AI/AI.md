@@ -11,4 +11,5 @@
   + priority    : Select
   + dead_line   : Date
   + created     : Date
+  + done        : Boolean
   + modified    : Date 
